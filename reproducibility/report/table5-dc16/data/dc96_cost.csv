@@ -1,0 +1,2 @@
+config,n,qemu,host_cores,wall_s,wall_sd,cost,cost_sd,gain,efficiency_mips,efficiency_sd,insns_G,time_vs_baseline,barrier_pct,barrier_sd,n_barrier,ctx_switch_pct
+96:24,1,ff32df96,24,4738.601262304,,28431.607573823996,,,6.546563932920658,,744.517346791,,34.26196317420769,,1,0.003465744851629387

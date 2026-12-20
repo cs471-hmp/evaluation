@@ -1,0 +1,13 @@
+\begin{table}
+\centering
+\caption{U-IPC of the servers over the checkpoints, 95\% confidence. No visible difference means smaller than the margin, not equal}
+\label{tab:uipc}
+\begin{tabular}{lrrrrrrr}
+\toprule
+Run & Config & Checkpoints & U-IPC & Error of the mean & Difference vs seq-val & KS p-value & Result \\
+\midrule
+ws-82-val & 8:2-val & 250 & 8.534 $\pm$ 2.622 & $\pm$3.8\% & -3.0\% $\pm$ 5.6\% & 0.47 & no visible difference \\
+ws-seq-val & seq-val & 250 & 8.799 $\pm$ 2.996 & $\pm$4.2\% & -- & -- & -- \\
+\bottomrule
+\end{tabular}
+\end{table}

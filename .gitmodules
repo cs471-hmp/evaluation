@@ -1,0 +1,3 @@
+[submodule "qflex"]
+	path = qflex
+	url = https://github.com/cs471-hmp/qflex.git

@@ -1,0 +1,162 @@
+metric,label,config,value
+L1I valid (%),dc-84,8:4,100.0
+L1I valid (%),dc-84-rep2,8:4,99.99755859375
+L1I valid (%),dc-84-rep3,8:4,100.0
+L1I valid (%),dc-84-half,8:4-half,100.0
+L1I valid (%),dc-84-quarter,8:4-quarter,100.0
+L1I valid (%),dc-84p,8:4-packed,100.0
+L1I valid (%),dc-84p-rep2,8:4-packed,100.0
+L1I valid (%),dc-84p-rep3,8:4-packed,100.0
+L1I valid (%),dc-84p-half,8:4-packed-half,100.0
+L1I valid (%),dc-84p-quarter,8:4-packed-quarter,100.0
+L1I valid (%),dc-82,8:2,100.0
+L1I valid (%),dc-82-rep2,8:2,100.0
+L1I valid (%),dc-82-rep3,8:2,100.0
+L1I valid (%),dc-82-servers,8:2-servers,100.0
+L1I valid (%),dc-82-s02-s13,8:2-s02-s13,100.0
+L1I valid (%),dc-82-s03-s12,8:2-s03-s12,100.0
+L1I valid (%),dc-82-c02-c13,8:2-c02-c13,100.0
+L1I valid (%),dc-82-c03-c12,8:2-c03-c12,100.0
+L1I valid (%),dc-84-split,8:4-split,100.0
+L1I valid (%),dc-84-three,8:4-three,100.0
+L1I valid (%),dc-seq,seq,100.0
+L1I valid (%),dc-82-val,8:2-val,100.0
+L1I valid (%),dc-seq-val,seq-val,100.0
+L1D valid (%),dc-84,8:4,98.99251302083333
+L1D valid (%),dc-84-rep2,8:4,99.08610026041667
+L1D valid (%),dc-84-rep3,8:4,98.89811197916667
+L1D valid (%),dc-84-half,8:4-half,99.30826822916667
+L1D valid (%),dc-84-quarter,8:4-quarter,99.0771484375
+L1D valid (%),dc-84p,8:4-packed,99.32454427083333
+L1D valid (%),dc-84p-rep2,8:4-packed,99.31640625
+L1D valid (%),dc-84p-rep3,8:4-packed,99.33837890625
+L1D valid (%),dc-84p-half,8:4-packed-half,99.39127604166667
+L1D valid (%),dc-84p-quarter,8:4-packed-quarter,99.36197916666667
+L1D valid (%),dc-82,8:2,98.89973958333333
+L1D valid (%),dc-82-rep2,8:2,99.07470703125
+L1D valid (%),dc-82-rep3,8:2,99.09342447916667
+L1D valid (%),dc-82-servers,8:2-servers,99.2822265625
+L1D valid (%),dc-82-s02-s13,8:2-s02-s13,99.23258463541667
+L1D valid (%),dc-82-s03-s12,8:2-s03-s12,99.24397786458333
+L1D valid (%),dc-82-c02-c13,8:2-c02-c13,99.19596354166667
+L1D valid (%),dc-82-c03-c12,8:2-c03-c12,98.97705078125
+L1D valid (%),dc-84-split,8:4-split,99.28304036458333
+L1D valid (%),dc-84-three,8:4-three,99.1064453125
+L1D valid (%),dc-seq,seq,99.55240885416667
+L1D valid (%),dc-82-val,8:2-val,99.10400390625
+L1D valid (%),dc-seq-val,seq-val,99.45393880208333
+L1D modified (%),dc-84,8:4,68.22464118583208
+L1D modified (%),dc-84-rep2,8:4,69.20669868637968
+L1D modified (%),dc-84-rep3,8:4,68.86122892457985
+L1D modified (%),dc-84-half,8:4-half,69.65070982647826
+L1D modified (%),dc-84-quarter,8:4-quarter,69.2015821291841
+L1D modified (%),dc-84p,8:4-packed,69.41901598322379
+L1D modified (%),dc-84p-rep2,8:4-packed,69.85270626485794
+L1D modified (%),dc-84p-rep3,8:4-packed,69.93939342375005
+L1D modified (%),dc-84p-half,8:4-packed-half,69.04567611036896
+L1D modified (%),dc-84p-quarter,8:4-packed-quarter,68.45061842648214
+L1D modified (%),dc-82,8:2,69.02837565352732
+L1D modified (%),dc-82-rep2,8:2,69.45626120818052
+L1D modified (%),dc-82-rep3,8:2,68.62321703991203
+L1D modified (%),dc-82-servers,8:2-servers,69.22909579417195
+L1D modified (%),dc-82-s02-s13,8:2-s02-s13,70.52903682101642
+L1D modified (%),dc-82-s03-s12,8:2-s03-s12,68.51723427025014
+L1D modified (%),dc-82-c02-c13,8:2-c02-c13,68.39124659703769
+L1D modified (%),dc-82-c03-c12,8:2-c03-c12,69.09741882969158
+L1D modified (%),dc-84-split,8:4-split,69.75500037041824
+L1D modified (%),dc-84-three,8:4-three,68.32515029352155
+L1D modified (%),dc-seq,seq,68.44648911053109
+L1D modified (%),dc-82-val,8:2-val,68.89879935484187
+L1D modified (%),dc-seq-val,seq-val,69.48867828636911
+LLC valid (%),dc-84,8:4,96.77060445149739
+LLC valid (%),dc-84-rep2,8:4,96.68858846028645
+LLC valid (%),dc-84-rep3,8:4,96.72192891438802
+LLC valid (%),dc-84-half,8:4-half,96.77703857421875
+LLC valid (%),dc-84-quarter,8:4-quarter,96.83430989583333
+LLC valid (%),dc-84p,8:4-packed,96.83934529622395
+LLC valid (%),dc-84p-rep2,8:4-packed,96.8450419108073
+LLC valid (%),dc-84p-rep3,8:4-packed,96.88173929850261
+LLC valid (%),dc-84p-half,8:4-packed-half,96.87629699707031
+LLC valid (%),dc-84p-quarter,8:4-packed-quarter,96.84964497884114
+LLC valid (%),dc-82,8:2,96.62264506022136
+LLC valid (%),dc-82-rep2,8:2,96.75417582194011
+LLC valid (%),dc-82-rep3,8:2,96.76317850748698
+LLC valid (%),dc-82-servers,8:2-servers,96.78675333658855
+LLC valid (%),dc-82-s02-s13,8:2-s02-s13,96.74161275227864
+LLC valid (%),dc-82-s03-s12,8:2-s03-s12,96.70122782389323
+LLC valid (%),dc-82-c02-c13,8:2-c02-c13,96.77055358886719
+LLC valid (%),dc-82-c03-c12,8:2-c03-c12,96.6949462890625
+LLC valid (%),dc-84-split,8:4-split,96.89010620117188
+LLC valid (%),dc-84-three,8:4-three,96.76460266113281
+LLC valid (%),dc-seq,seq,96.95594787597656
+LLC valid (%),dc-82-val,8:2-val,95.77018737792969
+LLC valid (%),dc-seq-val,seq-val,96.15684509277344
+LLC modified (%),dc-84,8:4,57.36105014071768
+LLC modified (%),dc-84-rep2,8:4,57.77226171074879
+LLC modified (%),dc-84-rep3,8:4,57.59254159516991
+LLC modified (%),dc-84-half,8:4-half,57.03416002913478
+LLC modified (%),dc-84-quarter,8:4-quarter,57.27908282782058
+LLC modified (%),dc-84p,8:4-packed,56.75778658547803
+LLC modified (%),dc-84p-rep2,8:4-packed,56.90571497565729
+LLC modified (%),dc-84p-rep3,8:4-packed,56.064021413475174
+LLC modified (%),dc-84p-half,8:4-packed-half,57.1186386940387
+LLC modified (%),dc-84p-quarter,8:4-packed-quarter,56.63773240083264
+LLC modified (%),dc-82,8:2,57.88920225662477
+LLC modified (%),dc-82-rep2,8:2,56.255849633536094
+LLC modified (%),dc-82-rep3,8:2,57.70992644287312
+LLC modified (%),dc-82-servers,8:2-servers,57.75763605105137
+LLC modified (%),dc-82-s02-s13,8:2-s02-s13,58.02321473586527
+LLC modified (%),dc-82-s03-s12,8:2-s03-s12,57.159731790361285
+LLC modified (%),dc-82-c02-c13,8:2-c02-c13,57.54670899940893
+LLC modified (%),dc-82-c03-c12,8:2-c03-c12,57.70761780748863
+LLC modified (%),dc-84-split,8:4-split,57.05101122648059
+LLC modified (%),dc-84-three,8:4-three,55.37089939593664
+LLC modified (%),dc-seq,seq,58.36084767737072
+LLC modified (%),dc-82-val,8:2-val,56.02571838867846
+LLC modified (%),dc-seq-val,seq-val,57.985671657785495
+Directory entries,dc-84,8:4,5453.966666666666
+Directory entries,dc-84-rep2,8:4,5501.6
+Directory entries,dc-84-rep3,8:4,5475.966666666666
+Directory entries,dc-84-half,8:4-half,5459.033333333334
+Directory entries,dc-84-quarter,8:4-quarter,5494.466666666666
+Directory entries,dc-84p,8:4-packed,5414.033333333334
+Directory entries,dc-84p-rep2,8:4-packed,5462.733333333334
+Directory entries,dc-84p-rep3,8:4-packed,5424.6
+Directory entries,dc-84p-half,8:4-packed-half,5392.833333333333
+Directory entries,dc-84p-quarter,8:4-packed-quarter,5369.366666666667
+Directory entries,dc-82,8:2,5459.833333333333
+Directory entries,dc-82-rep2,8:2,5457.333333333333
+Directory entries,dc-82-rep3,8:2,5450.5
+Directory entries,dc-82-servers,8:2-servers,5454.7
+Directory entries,dc-82-s02-s13,8:2-s02-s13,5448.366666666667
+Directory entries,dc-82-s03-s12,8:2-s03-s12,5467.666666666667
+Directory entries,dc-82-c02-c13,8:2-c02-c13,5458.8
+Directory entries,dc-82-c03-c12,8:2-c03-c12,5437.933333333333
+Directory entries,dc-84-split,8:4-split,5467.9
+Directory entries,dc-84-three,8:4-three,5474.366666666667
+Directory entries,dc-seq,seq,5445.466666666666
+Directory entries,dc-82-val,8:2-val,5488.366666666667
+Directory entries,dc-seq-val,seq-val,5396.166666666667
+Directory shared,dc-84,8:4,2186.0333333333333
+Directory shared,dc-84-rep2,8:4,2208.2
+Directory shared,dc-84-rep3,8:4,2201.0666666666666
+Directory shared,dc-84-half,8:4-half,2183.0
+Directory shared,dc-84-quarter,8:4-quarter,2193.866666666667
+Directory shared,dc-84p,8:4-packed,2101.1666666666665
+Directory shared,dc-84p-rep2,8:4-packed,2164.233333333333
+Directory shared,dc-84p-rep3,8:4-packed,2125.0333333333333
+Directory shared,dc-84p-half,8:4-packed-half,2088.4
+Directory shared,dc-84p-quarter,8:4-packed-quarter,2093.1666666666665
+Directory shared,dc-82,8:2,2179.9666666666667
+Directory shared,dc-82-rep2,8:2,2165.0
+Directory shared,dc-82-rep3,8:2,2182.5
+Directory shared,dc-82-servers,8:2-servers,2163.6
+Directory shared,dc-82-s02-s13,8:2-s02-s13,2139.733333333333
+Directory shared,dc-82-s03-s12,8:2-s03-s12,2154.133333333333
+Directory shared,dc-82-c02-c13,8:2-c02-c13,2183.8
+Directory shared,dc-82-c03-c12,8:2-c03-c12,2166.4333333333334
+Directory shared,dc-84-split,8:4-split,2171.5666666666666
+Directory shared,dc-84-three,8:4-three,2210.6666666666665
+Directory shared,dc-seq,seq,2148.9333333333334
+Directory shared,dc-82-val,8:2-val,2197.5666666666666
+Directory shared,dc-seq-val,seq-val,2082.366666666667

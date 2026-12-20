@@ -1,0 +1,27 @@
+\begin{table}
+\centering
+\caption{Cost and gain over 8:8 (n = runs; std only with 3 or more runs; a dash means not recorded)}
+\label{tab:cost}
+\begin{tabular}{lrrrrrrrr}
+\toprule
+Config & Runs & Host cores & Wall time (s) & Cost (core-s/sim-s) & Gain & Efficiency (MIPS/core) & Barrier (\%) & QEMU \\
+\midrule
+8:8 & 3 & 8 & 1,403 $\pm$ 11 & 2,807 $\pm$ 22 & 1.00 & 5.98 $\pm$ 0.05 & 45.1 $\pm$ 0.1 & 79669630 \\
+8:4 & 3 & 4 & 2,247 $\pm$ 12 & 2,247 $\pm$ 12 & 1.25 & 7.70 $\pm$ 0.03 & 33.0 $\pm$ 0.0 & ff32df96 \\
+8:4-half & 1 & 4 & 2,188 & 2,188 & 1.28 & 7.57 & 32.2 & ff32df96 \\
+8:4-quarter & 1 & 4 & 2,242 & 2,242 & 1.25 & 7.44 & 31.8 & ff32df96 \\
+8:4-packed & 3 & 4 & 2,416 $\pm$ 6 & 2,416 $\pm$ 6 & 1.16 & 7.14 $\pm$ 0.01 & 38.0 $\pm$ 0.1 & ff32df96 \\
+8:4-packed-half & 1 & 4 & 2,366 & 2,366 & 1.19 & 7.10 & 37.9 & ff32df96 \\
+8:4-packed-quarter & 1 & 4 & 2,385 & 2,385 & 1.18 & 7.05 & 37.9 & ff32df96 \\
+8:2 & 3 & 2 & 3,355 $\pm$ 22 & 1,678 $\pm$ 11 & 1.67 & 10.67 $\pm$ 0.07 & 16.3 $\pm$ 0.1 & ff32df96 \\
+8:2-servers & 1 & 2 & 3,865 & 1,932 & 1.45 & 9.21 & 27.9 & ff32df96 \\
+8:2-s02-s13 & 1 & 2 & 3,358 & 1,679 & 1.67 & 10.71 & 16.2 & ff32df96 \\
+8:2-s03-s12 & 1 & 2 & 3,385 & 1,692 & 1.66 & 10.62 & 16.6 & ff32df96 \\
+8:2-c02-c13 & 1 & 2 & 3,379 & 1,690 & 1.66 & 10.68 & 16.4 & ff32df96 \\
+8:2-c03-c12 & 1 & 2 & 3,403 & 1,702 & 1.65 & 10.53 & 16.3 & ff32df96 \\
+8:4-split & 1 & 4 & 2,471 & 2,471 & 1.14 & 6.98 & 38.5 & ff32df96 \\
+8:4-three & 1 & 4 & 2,337 & 2,337 & 1.20 & 7.34 & 36.0 & ff32df96 \\
+seq & 1 & 1 & 6,232 & 1,558 & 1.80 & 12.16 & -- & cb899959 \\
+\bottomrule
+\end{tabular}
+\end{table}

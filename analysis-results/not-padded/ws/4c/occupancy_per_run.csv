@@ -1,0 +1,57 @@
+metric,label,config,value
+L1I valid (%),84,8:4,73.38623046875
+L1I valid (%),84-perf,8:4,73.13639322916667
+L1I valid (%),84p,8:4-packed,69.55403645833333
+L1I valid (%),84h,8:4-half,67.48128255208333
+L1I valid (%),82,8:2,74.50520833333333
+L1I valid (%),82-perf,8:2,71.123046875
+L1I valid (%),82-servers,8:2-servers,69.28955078125
+L1I valid (%),seq,seq,71.38916015625
+L1D valid (%),84,8:4,88.69466145833333
+L1D valid (%),84-perf,8:4,87.02392578125
+L1D valid (%),84p,8:4-packed,86.84326171875
+L1D valid (%),84h,8:4-half,86.83919270833333
+L1D valid (%),82,8:2,91.171875
+L1D valid (%),82-perf,8:2,88.24951171875
+L1D valid (%),82-servers,8:2-servers,86.13444010416667
+L1D valid (%),seq,seq,88.15185546875
+L1D modified (%),84,8:4,72.13919615786985
+L1D modified (%),84-perf,8:4,74.82208835306591
+L1D modified (%),84p,8:4-packed,72.74152626099786
+L1D modified (%),84h,8:4-half,70.88059428952765
+L1D modified (%),82,8:2,75.408614726454
+L1D modified (%),82-perf,8:2,73.36728235034964
+L1D modified (%),82-servers,8:2-servers,73.60443165407149
+L1D modified (%),seq,seq,70.69590632773652
+LLC valid (%),84,8:4,98.46697489420573
+LLC valid (%),84-perf,8:4,98.30612182617188
+LLC valid (%),84p,8:4-packed,98.3740743001302
+LLC valid (%),84h,8:4-half,98.49192301432292
+LLC valid (%),82,8:2,98.314208984375
+LLC valid (%),82-perf,8:2,98.3734639485677
+LLC valid (%),82-servers,8:2-servers,98.37618509928386
+LLC valid (%),seq,seq,98.31606547037761
+LLC modified (%),84,8:4,63.20402150896418
+LLC modified (%),84-perf,8:4,64.12276962308515
+LLC modified (%),84p,8:4-packed,65.13764870092913
+LLC modified (%),84h,8:4-half,63.48914279107698
+LLC modified (%),82,8:2,63.631727820807946
+LLC modified (%),82-perf,8:2,62.97825583607574
+LLC modified (%),82-servers,8:2-servers,64.41249245932349
+LLC modified (%),seq,seq,62.260120427690154
+Directory entries,84,8:4,5677.0
+Directory entries,84-perf,8:4,5740.3
+Directory entries,84p,8:4-packed,5534.1
+Directory entries,84h,8:4-half,5567.5
+Directory entries,82,8:2,5861.833333333333
+Directory entries,82-perf,8:2,5681.833333333333
+Directory entries,82-servers,8:2-servers,5523.566666666667
+Directory entries,seq,seq,5602.433333333333
+Directory shared,84,8:4,2354.0333333333333
+Directory shared,84-perf,8:4,2363.8
+Directory shared,84p,8:4-packed,2210.5
+Directory shared,84h,8:4-half,2244.5333333333333
+Directory shared,82,8:2,2368.9666666666667
+Directory shared,82-perf,8:2,2289.233333333333
+Directory shared,82-servers,8:2-servers,2200.633333333333
+Directory shared,seq,seq,2236.9333333333334

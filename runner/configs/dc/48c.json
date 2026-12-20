@@ -1,0 +1,18 @@
+{
+  "workload": "dc",
+  "prebuilt": "48c/dc",
+  "runs": [
+    {
+      "name": "dc-48c-parallel-orchestration-96-24-ts-10000",
+      "map": "96-24",
+      "qemu": "p3",
+      "plugin": "std-48c",
+      "mode": "fw",
+      "samples": 30,
+      "qstats": true,
+      "time_slice_ns": 10000,
+      "sequential": false,
+      "est_min": 80
+    }
+  ]
+}

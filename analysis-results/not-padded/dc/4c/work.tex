@@ -1,0 +1,23 @@
+\begin{table}
+\centering
+\caption{Simulated work executed by each run (quantum of 10 $\mu$s: expected budget 10,000 ns)}
+\label{tab:work}
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+Run & Config & vCPUs & Quanta per vCPU & Missing & Double & Budget per quantum (ns) & Instruction diff (max, \%) & Instructions (10^9) & Issues \\
+\midrule
+dc-88 & 8:8 & 8 & 400,044 & 0 & 0 & 9,999.3 & 0.0000 & 67.83 & 0 \\
+dc-84 & 8:4 & 8 & 400,044 & 0 & 0 & 9,999.3 & 0.0000 & 69.39 & 0 \\
+dc-84-hitm & 8:4 & 8 & 400,044 & 0 & 0 & 9,999.3 & 0.0000 & 69.06 & 0 \\
+dc-84-c2c & 8:4 & 8 & 400,044 & 0 & 0 & 9,999.3 & 0.0000 & 69.22 & 0 \\
+dc-84p & 8:4-packed & 8 & 400,044 & 0 & 0 & 9,999.3 & 0.0000 & 69.04 & 0 \\
+dc-84p-hitm & 8:4-packed & 8 & 400,044 & 0 & 0 & 9,999.3 & 0.0000 & 69.12 & 0 \\
+dc-84p-c2c & 8:4-packed & 8 & 400,044 & 0 & 0 & 9,999.3 & 0.0000 & 69.00 & 0 \\
+dc-84p-half & 8:4-packed-half & 8 & 400,044 & 0 & 0 & 9,999.3 & 0.0000 & 67.30 & 0 \\
+dc-84p-quarter & 8:4-packed-quarter & 8 & 400,044 & 0 & 0 & 9,999.3 & 0.0000 & 67.29 & 0 \\
+dc-82 & 8:2 & 8 & 400,044 & 0 & 0 & 9,999.3 & 0.0000 & 71.74 & 0 \\
+dc-82-hitm & 8:2 & 8 & 400,044 & 0 & 0 & 9,999.3 & 0.0000 & 71.57 & 0 \\
+dc-82-c2c & 8:2 & 8 & 400,044 & 0 & 0 & 9,999.3 & 0.0000 & 71.75 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}

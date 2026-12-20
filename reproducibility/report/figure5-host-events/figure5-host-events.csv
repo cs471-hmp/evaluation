@@ -1,0 +1,9 @@
+workload,metric,original_8_4,packed_8_4,8_2
+Web Search,L1D misses,0.996,1.004,0.998
+Web Search,L2 misses,0.96,0.898,0.853
+Web Search,LLC misses,0.991,1.023,1.005
+Web Search,HITM transfers,1.077,0.187,0.186
+Data Caching,L1D misses,0.946,0.954,0.891
+Data Caching,L2 misses,0.917,0.939,0.844
+Data Caching,LLC misses,1.347,1.427,1.453
+Data Caching,HITM transfers,0.56,0.335,0.231

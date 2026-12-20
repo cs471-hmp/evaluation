@@ -1,0 +1,31 @@
+[project]
+name = "evaluation"
+version = "0.1.0"
+description = "Experiment runner, analysis scripts and report tables of the QFlex time-multiplexing project"
+requires-python = ">=3.12"
+# The versions that built analysis-results/ (the venv of cs471-hmp/qflex).
+dependencies = [
+    "matplotlib==3.11.2",
+    "numpy==2.5.4",
+    "pandas==3.0.6",
+    "plotille==6.0.5",  # result.py of qflex
+    "rich==15.0.0",
+    "scipy==1.18.1",
+]
+
+[tool.uv]
+package = false
+# Indirect dependencies, also as in the venv of qflex: another fonttools changes the font subsets in the PDFs.
+constraint-dependencies = [
+    "contourpy==1.4.0",
+    "cycler==0.12.1",
+    "fonttools==4.68.0",
+    "kiwisolver==1.5.1",
+    "markdown-it-py==4.2.0",
+    "mdurl==0.1.2",
+    "packaging==26.3",
+    "pillow==13.0.0",
+    "pygments==2.21.0",
+    "pyparsing==3.3.3",
+    "python-dateutil==2.9.0.post0",
+]

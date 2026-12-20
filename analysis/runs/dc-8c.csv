@@ -1,0 +1,4 @@
+label,workload,config,experiment,qemu,host_cores,ckpt,use,walltime,timing_csv,perf_dir
+dc16-16,dc,16:16,padded/dc/8c/dc-8c-parallel-orchestration,79669630,16,30,yes,yes,none,
+dc16-8,dc,16:8,padded/dc/8c/dc-8c-parallel-orchestration-16-8-ts-10000,ff32df96,8,30,yes,yes,none,
+dc16-4,dc,16:4,padded/dc/8c/dc-8c-parallel-orchestration-16-4-ts-10000,ff32df96,4,30,yes,yes,none,

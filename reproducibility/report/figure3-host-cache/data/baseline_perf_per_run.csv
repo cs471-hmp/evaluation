@@ -1,0 +1,19 @@
+name,workload,target_cores,map,event,per_ksi
+dc-4c-parallel-perf-hitm,dc,8,8-8,longest_lat_cache.reference [cpu],4248.160983
+dc-4c-parallel-perf-hitm,dc,8,8-8,longest_lat_cache.miss [cpu],1.032794
+dc-4c-parallel-perf-hitm,dc,8,8-8,all_hitm,64.356470
+ws-4c-parallel-perf-hitm,ws,8,8-8,longest_lat_cache.reference [cpu],2882.058800
+ws-4c-parallel-perf-hitm,ws,8,8-8,longest_lat_cache.miss [cpu],12.139705
+ws-4c-parallel-perf-hitm,ws,8,8-8,all_hitm,126.052534
+dc-4c-parallel-perf-hitm-rep2,dc,8,8-8,longest_lat_cache.reference [cpu],4237.681671
+dc-4c-parallel-perf-hitm-rep2,dc,8,8-8,longest_lat_cache.miss [cpu],1.036560
+dc-4c-parallel-perf-hitm-rep2,dc,8,8-8,all_hitm,69.796760
+dc-4c-parallel-perf-hitm-rep3,dc,8,8-8,longest_lat_cache.reference [cpu],4192.591392
+dc-4c-parallel-perf-hitm-rep3,dc,8,8-8,longest_lat_cache.miss [cpu],0.952148
+dc-4c-parallel-perf-hitm-rep3,dc,8,8-8,all_hitm,72.061924
+ws-4c-parallel-perf-hitm-rep2,ws,8,8-8,longest_lat_cache.reference [cpu],2537.829797
+ws-4c-parallel-perf-hitm-rep2,ws,8,8-8,longest_lat_cache.miss [cpu],11.987949
+ws-4c-parallel-perf-hitm-rep2,ws,8,8-8,all_hitm,142.888176
+ws-4c-parallel-perf-hitm-rep3,ws,8,8-8,longest_lat_cache.reference [cpu],2801.235802
+ws-4c-parallel-perf-hitm-rep3,ws,8,8-8,longest_lat_cache.miss [cpu],11.792636
+ws-4c-parallel-perf-hitm-rep3,ws,8,8-8,all_hitm,155.037306

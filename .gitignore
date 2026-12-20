@@ -1,0 +1,7 @@
+# Raw results (tens of GB): a symlink to ../qflex/results, or pass --results
+results
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.claude

@@ -1,0 +1,7 @@
+workload,config,runs,runs_with_barrier,barrier_pct,gain,wall_s,ctx_switch_pct
+Web Search,8:8,3,3,69.6,1.0,7832,0.0
+Web Search,8:4,3,3,41.73,2.016,7770,0.0
+Web Search,8:2,3,3,22.26,2.956,10598,0.0
+Data Caching,8:8,3,3,45.08,1.0,1403,0.0
+Data Caching,8:4,3,3,32.97,1.249,2247,0.0
+Data Caching,8:2,3,3,16.3,1.673,3355,0.0

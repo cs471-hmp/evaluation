@@ -1,0 +1,150 @@
+{
+  "workload": "dc",
+  "prebuilt": "8c/dc",
+  "runs": [
+    {
+      "name": "dc-8c-parallel-orchestration",
+      "map": "16-16",
+      "qemu": "qstats",
+      "plugin": "std-8c",
+      "mode": "fw",
+      "samples": 30,
+      "qstats": true,
+      "time_slice_ns": null,
+      "sequential": false,
+      "est_min": 25
+    },
+    {
+      "name": "dc-8c-parallel-orchestration-16-8-ts-10000",
+      "map": "16-8",
+      "qemu": "p3",
+      "plugin": "std-8c",
+      "mode": "fw",
+      "samples": 30,
+      "qstats": true,
+      "time_slice_ns": 10000,
+      "sequential": false,
+      "est_min": 39
+    },
+    {
+      "name": "dc-8c-parallel-orchestration-16-4-ts-10000",
+      "map": "16-4",
+      "qemu": "p3",
+      "plugin": "std-8c",
+      "mode": "fw",
+      "samples": 30,
+      "qstats": true,
+      "time_slice_ns": 10000,
+      "sequential": false,
+      "est_min": 57
+    },
+    {
+      "name": "dc-8c-parallel-perf-hitm",
+      "map": "16-16",
+      "qemu": "orig",
+      "plugin": "std-8c",
+      "mode": "stat",
+      "samples": 30,
+      "qstats": false,
+      "time_slice_ns": null,
+      "sequential": false,
+      "est_min": 26
+    },
+    {
+      "name": "dc-8c-parallel-orchestration-16-8-ts-10000-perf-hitm",
+      "map": "16-8",
+      "qemu": "p3",
+      "plugin": "std-8c",
+      "mode": "stat",
+      "samples": 30,
+      "qstats": true,
+      "time_slice_ns": null,
+      "sequential": false,
+      "est_min": 40
+    },
+    {
+      "name": "dc-8c-parallel-orchestration-16-4-ts-10000-perf-hitm",
+      "map": "16-4",
+      "qemu": "p3",
+      "plugin": "std-8c",
+      "mode": "stat",
+      "samples": 30,
+      "qstats": true,
+      "time_slice_ns": null,
+      "sequential": false,
+      "est_min": 58
+    },
+    {
+      "name": "dc-8c-parallel-orchestration-coh",
+      "map": "16-16",
+      "qemu": "qstats",
+      "plugin": "coh-8c",
+      "mode": "fw",
+      "samples": 30,
+      "qstats": true,
+      "time_slice_ns": null,
+      "sequential": false,
+      "est_min": 25
+    },
+    {
+      "name": "dc-8c-parallel-orchestration-16-8-ts-10000-coh",
+      "map": "16-8",
+      "qemu": "p3",
+      "plugin": "coh-8c",
+      "mode": "fw",
+      "samples": 30,
+      "qstats": true,
+      "time_slice_ns": 10000,
+      "sequential": false,
+      "est_min": 39
+    },
+    {
+      "name": "dc-8c-parallel-orchestration-16-4-ts-10000-coh",
+      "map": "16-4",
+      "qemu": "p3",
+      "plugin": "coh-8c",
+      "mode": "fw",
+      "samples": 30,
+      "qstats": true,
+      "time_slice_ns": 10000,
+      "sequential": false,
+      "est_min": 57
+    },
+    {
+      "name": "dc-8c-parallel-perf-c2c",
+      "map": "16-16",
+      "qemu": "orig",
+      "plugin": "std-8c",
+      "mode": "c2c",
+      "samples": 30,
+      "qstats": false,
+      "time_slice_ns": null,
+      "sequential": false,
+      "est_min": 26
+    },
+    {
+      "name": "dc-8c-parallel-orchestration-16-8-ts-10000-perf-c2c",
+      "map": "16-8",
+      "qemu": "p3",
+      "plugin": "std-8c",
+      "mode": "c2c",
+      "samples": 30,
+      "qstats": true,
+      "time_slice_ns": null,
+      "sequential": false,
+      "est_min": 40
+    },
+    {
+      "name": "dc-8c-parallel-orchestration-16-4-ts-10000-perf-c2c",
+      "map": "16-4",
+      "qemu": "p3",
+      "plugin": "std-8c",
+      "mode": "c2c",
+      "samples": 30,
+      "qstats": true,
+      "time_slice_ns": null,
+      "sequential": false,
+      "est_min": 58
+    }
+  ]
+}

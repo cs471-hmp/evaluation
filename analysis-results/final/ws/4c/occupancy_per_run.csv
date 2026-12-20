@@ -1,0 +1,134 @@
+metric,label,config,value
+L1I valid (%),84,8:4,70.46712239583333
+L1I valid (%),84-rep2,8:4,72.85237630208333
+L1I valid (%),84-rep3,8:4,71.68619791666667
+L1I valid (%),84-half,8:4-half,71.54541015625
+L1I valid (%),84-quarter,8:4-quarter,74.34977213541667
+L1I valid (%),84p,8:4-packed,73.13069661458333
+L1I valid (%),84p-rep2,8:4-packed,74.80224609375
+L1I valid (%),84p-rep3,8:4-packed,68.13069661458333
+L1I valid (%),84p-half,8:4-packed-half,75.50618489583333
+L1I valid (%),84p-quarter,8:4-packed-quarter,68.81510416666667
+L1I valid (%),82,8:2,72.22737630208333
+L1I valid (%),82-rep2,8:2,67.197265625
+L1I valid (%),82-rep3,8:2,75.91145833333333
+L1I valid (%),82-servers,8:2-servers,75.43375651041667
+L1I valid (%),84-split,8:4-split,73.38785807291667
+L1I valid (%),84-three,8:4-three,73.19498697916667
+L1I valid (%),seq,seq,69.6630859375
+L1I valid (%),ws-82-val,8:2-val,70.322265625
+L1I valid (%),ws-seq-val,seq-val,64.52555338541667
+L1D valid (%),84,8:4,87.23876953125
+L1D valid (%),84-rep2,8:4,89.62890625
+L1D valid (%),84-rep3,8:4,90.51432291666667
+L1D valid (%),84-half,8:4-half,87.27376302083333
+L1D valid (%),84-quarter,8:4-quarter,89.24153645833333
+L1D valid (%),84p,8:4-packed,87.54475911458333
+L1D valid (%),84p-rep2,8:4-packed,91.84814453125
+L1D valid (%),84p-rep3,8:4-packed,87.90690104166667
+L1D valid (%),84p-half,8:4-packed-half,89.27571614583333
+L1D valid (%),84p-quarter,8:4-packed-quarter,85.20263671875
+L1D valid (%),82,8:2,88.017578125
+L1D valid (%),82-rep2,8:2,85.6103515625
+L1D valid (%),82-rep3,8:2,88.30403645833333
+L1D valid (%),82-servers,8:2-servers,87.65869140625
+L1D valid (%),84-split,8:4-split,89.11702473958333
+L1D valid (%),84-three,8:4-three,88.69547526041667
+L1D valid (%),seq,seq,87.45930989583333
+L1D valid (%),ws-82-val,8:2-val,80.7470703125
+L1D valid (%),ws-seq-val,seq-val,77.40397135416667
+L1D modified (%),84,8:4,72.30160826619698
+L1D modified (%),84-rep2,8:4,69.8231104587734
+L1D modified (%),84-rep3,8:4,71.97606996007559
+L1D modified (%),84-half,8:4-half,72.35216417272642
+L1D modified (%),84-quarter,8:4-quarter,74.02748213098683
+L1D modified (%),84p,8:4-packed,72.94353994729313
+L1D modified (%),84p-rep2,8:4-packed,71.45049807603775
+L1D modified (%),84p-rep3,8:4-packed,79.22224621528704
+L1D modified (%),84p-half,8:4-packed-half,72.45575402627756
+L1D modified (%),84p-quarter,8:4-packed-quarter,73.3731278016697
+L1D modified (%),82,8:2,73.20948578650065
+L1D modified (%),82-rep2,8:2,74.73082845614164
+L1D modified (%),82-rep3,8:2,73.64559776394138
+L1D modified (%),82-servers,8:2-servers,73.69606648341508
+L1D modified (%),84-split,8:4-split,71.48822624694454
+L1D modified (%),84-three,8:4-three,73.77629391415532
+L1D modified (%),seq,seq,75.66640478658678
+L1D modified (%),ws-82-val,8:2-val,72.01976405419686
+L1D modified (%),ws-seq-val,seq-val,72.15568728398358
+LLC valid (%),84,8:4,98.40324401855469
+LLC valid (%),84-rep2,8:4,98.37656656901042
+LLC valid (%),84-rep3,8:4,98.23954264322917
+LLC valid (%),84-half,8:4-half,98.42496236165364
+LLC valid (%),84-quarter,8:4-quarter,98.34401448567708
+LLC valid (%),84p,8:4-packed,98.46837361653645
+LLC valid (%),84p-rep2,8:4-packed,98.18946838378906
+LLC valid (%),84p-rep3,8:4-packed,98.14262390136719
+LLC valid (%),84p-half,8:4-packed-half,98.48988850911458
+LLC valid (%),84p-quarter,8:4-packed-quarter,98.45781962076823
+LLC valid (%),82,8:2,98.49273681640625
+LLC valid (%),82-rep2,8:2,98.3416748046875
+LLC valid (%),82-rep3,8:2,98.39708964029948
+LLC valid (%),82-servers,8:2-servers,98.331298828125
+LLC valid (%),84-split,8:4-split,98.36110432942708
+LLC valid (%),84-three,8:4-three,98.3941141764323
+LLC valid (%),seq,seq,98.22052001953125
+LLC valid (%),ws-82-val,8:2-val,98.63522847493489
+LLC valid (%),ws-seq-val,seq-val,98.72525533040364
+LLC modified (%),84,8:4,63.62601936052214
+LLC modified (%),84-rep2,8:4,64.25974771107967
+LLC modified (%),84-rep3,8:4,62.751654615005464
+LLC modified (%),84-half,8:4-half,63.74717686661867
+LLC modified (%),84-quarter,8:4-quarter,62.26099254900943
+LLC modified (%),84p,8:4-packed,62.96720582414728
+LLC modified (%),84p-rep2,8:4-packed,63.294774986562594
+LLC modified (%),84p-rep3,8:4-packed,62.16020906314635
+LLC modified (%),84p-half,8:4-packed-half,64.6047334753378
+LLC modified (%),84p-quarter,8:4-packed-quarter,64.79366122281483
+LLC modified (%),82,8:2,63.308471576003036
+LLC modified (%),82-rep2,8:2,63.35194230488678
+LLC modified (%),82-rep3,8:2,63.852486527174385
+LLC modified (%),82-servers,8:2-servers,63.5217660054708
+LLC modified (%),84-split,8:4-split,62.887800926024134
+LLC modified (%),84-three,8:4-three,64.49782449622822
+LLC modified (%),seq,seq,63.150487672249525
+LLC modified (%),ws-82-val,8:2-val,64.53876706690603
+LLC modified (%),ws-seq-val,seq-val,65.00356267519382
+Directory entries,84,8:4,5624.066666666667
+Directory entries,84-rep2,8:4,5835.1
+Directory entries,84-rep3,8:4,5868.5
+Directory entries,84-half,8:4-half,5597.5
+Directory entries,84-quarter,8:4-quarter,5787.233333333334
+Directory entries,84p,8:4-packed,5731.1
+Directory entries,84p-rep2,8:4-packed,5880.8
+Directory entries,84p-rep3,8:4-packed,5449.066666666667
+Directory entries,84p-half,8:4-packed-half,5815.333333333333
+Directory entries,84p-quarter,8:4-packed-quarter,5519.2
+Directory entries,82,8:2,5635.866666666667
+Directory entries,82-rep2,8:2,5418.3
+Directory entries,82-rep3,8:2,5639.833333333333
+Directory entries,82-servers,8:2-servers,5622.833333333333
+Directory entries,84-split,8:4-split,5829.366666666667
+Directory entries,84-three,8:4-three,5743.733333333334
+Directory entries,seq,seq,5481.333333333333
+Directory entries,ws-82-val,8:2-val,5423.8
+Directory entries,ws-seq-val,seq-val,5088.633333333333
+Directory shared,84,8:4,2286.266666666667
+Directory shared,84-rep2,8:4,2452.4333333333334
+Directory shared,84-rep3,8:4,2369.866666666667
+Directory shared,84-half,8:4-half,2293.5
+Directory shared,84-quarter,8:4-quarter,2350.133333333333
+Directory shared,84p,8:4-packed,2381.5666666666666
+Directory shared,84p-rep2,8:4-packed,2380.2
+Directory shared,84p-rep3,8:4-packed,2011.7666666666667
+Directory shared,84p-half,8:4-packed-half,2424.8333333333335
+Directory shared,84p-quarter,8:4-packed-quarter,2234.0
+Directory shared,82,8:2,2328.5333333333333
+Directory shared,82-rep2,8:2,2080.5666666666666
+Directory shared,82-rep3,8:2,2343.0
+Directory shared,82-servers,8:2-servers,2268.5666666666666
+Directory shared,84-split,8:4-split,2409.2
+Directory shared,84-three,8:4-three,2318.3333333333335
+Directory shared,seq,seq,2121.4333333333334
+Directory shared,ws-82-val,8:2-val,2452.266666666667
+Directory shared,ws-seq-val,seq-val,2189.0

@@ -1,0 +1,7 @@
+workload,config,runs,host_cores,cost,exec_cost,barrier_cost,gain,wall_s
+Web Search,8:8,1,8,12572.8,3801.8,8771.1,1.0,7858
+Web Search,8:4,1,4,6216.6,3654.8,2561.8,2.02,7771
+Web Search,8:2,1,2,4240.7,3288.7,951.9,2.96,10602
+Data Caching,8:8,1,8,2785.5,1528.3,1257.1,1.0,1393
+Data Caching,8:4,1,4,2254.7,1511.2,743.4,1.24,2255
+Data Caching,8:2,1,2,1690.2,1412.0,278.2,1.65,3380
